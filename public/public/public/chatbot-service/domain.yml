@@ -1,0 +1,65 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - ask_malaria_symptoms
+  - ask_malaria_prevention
+  - ask_malaria_treatment
+  - ask_malaria_risk
+  - bot_challenge
+  - ask_county_list
+  - ask_county_stats
+  - predict_regional_cases
+
+entities:
+  - county
+  - months
+
+slots:
+  county:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: county
+  months:
+    type: float
+    mappings:
+      - type: from_entity
+        entity: months
+
+responses:
+  utter_greet:
+  - text: "Hello! I'm a Malaria Information Assistant. How can I help you today?"
+
+  utter_goodbye:
+  - text: "Goodbye. Stay healthy!"
+
+  utter_iamabot:
+  - text: "I am a bot, powered by Rasa. I'm here to provide information about malaria."
+
+  utter_malaria_symptoms:
+  - text: "Common symptoms of malaria include fever, chills, headache, muscle aches, and fatigue. Some people also experience nausea, vomiting, and diarrhea. Severe cases can lead to confusion, seizures, and other complications."
+
+  utter_malaria_prevention:
+  - text: "To prevent malaria: 1) Use insect repellent with DEET, 2) Sleep under insecticide-treated bed nets, 3) Wear long sleeves and pants at dawn and dusk, 4) Take antimalarial medications if traveling to high-risk areas, and 5) Eliminate standing water where mosquitoes breed."
+
+  utter_malaria_treatment:
+  - text: "Malaria is typically treated with antimalarial drugs. The specific medications depend on the type of malaria, severity, and local patterns of drug resistance. Early diagnosis and treatment is crucial to prevent complications."
+
+  utter_malaria_risk:
+  - text: "Risk factors for malaria include living in or traveling to areas where malaria is common, especially rural areas with mosquito populations. Young children, pregnant women, and people with compromised immune systems are at higher risk for severe malaria."
+  
+  utter_ask_county:
+  - text: "Which Kenyan county would you like to get malaria predictions for?"
+  
+  utter_ask_time_period:
+  - text: "For how many months ahead would you like to see predictions? (default is 2 months)"
+
+actions:
+  - action_get_county_list
+  - action_get_county_stats
+  - action_predict_regional_cases
+  - action_get_malaria_info

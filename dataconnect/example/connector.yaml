@@ -1,0 +1,73 @@
+connectorId: example
+generate:
+  javascriptSdk:
+    - outputDir: ..\..\v1_gcp_climalaria\functions\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\v1_gcp_climalaria\functions
+      react: false
+      angular: false
+    - outputDir: ..\..\v1_gcp_climalaria\climalaria\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\v1_gcp_climalaria\climalaria
+      react: true
+      angular: false
+    - outputDir: ..\..\public\functions\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\functions
+      react: false
+      angular: false
+    - outputDir: ..\..\public\climalaria\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\climalaria
+      react: true
+      angular: false
+    - outputDir: ..\..\v1_gcp_climalaria\public\functions\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\v1_gcp_climalaria\public\functions
+      react: false
+      angular: false
+    - outputDir: ..\..\v1_gcp_climalaria\public\climalaria\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\v1_gcp_climalaria\public\climalaria
+      react: true
+      angular: false
+    - outputDir: ..\..\public\v1_gcp_climalaria\functions\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\v1_gcp_climalaria\functions
+      react: false
+      angular: false
+    - outputDir: ..\..\public\v1_gcp_climalaria\climalaria\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\v1_gcp_climalaria\climalaria
+      react: true
+      angular: false
+    - outputDir: ..\..\public\public\functions\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\public\functions
+      react: false
+      angular: false
+    - outputDir: ..\..\public\public\climalaria\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\public\climalaria
+      react: true
+      angular: false
+    - outputDir: ..\..\public\v1_gcp_climalaria\public\functions\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\v1_gcp_climalaria\public\functions
+      react: false
+      angular: false
+    - outputDir: ..\..\public\v1_gcp_climalaria\public\climalaria\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\v1_gcp_climalaria\public\climalaria
+      react: true
+      angular: false
+    - outputDir: ..\..\public\public\public\functions\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\public\public\functions
+      react: false
+      angular: false
+    - outputDir: ..\..\public\public\public\climalaria\src\dataconnect-generated
+      package: "@dataconnect/generated"
+      packageJsonDir: ..\..\public\public\public\climalaria
+      react: true
+      angular: false

@@ -1,0 +1,60 @@
+version: '3.8'
+
+services:
+  # React Frontend
+  frontend:
+    # You would need to reference your existing React frontend Dockerfile here
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - rasa-server
+    environment:
+      - REACT_APP_RASA_API_URL=http://localhost:5005
+    networks:
+      - malaria-net
+
+  # Rasa Server
+  rasa-server:
+    build: ./chatbot-service/rasa
+    ports:
+      - "5005:5005"
+    depends_on:
+      - rasa-actions
+    volumes:
+      - ./chatbot-service/rasa/models:/app/models
+    command: >
+      run 
+      --enable-api
+      --cors "*"
+      --debug
+    networks:
+      - malaria-net
+
+  # Rasa Actions Server
+  rasa-actions:
+    build: ./chatbot-service/actions
+    ports:
+      - "5055:5055"
+    depends_on:
+      - ml-service
+    environment:
+      - ML_SERVICE_URL=http://ml-service:5000
+    volumes:
+      - ./chatbot-service/actions:/app
+    networks:
+      - malaria-net
+
+  # ML Service
+  ml-service:
+    build: ./ml-service
+    ports:
+      - "8000:5000"
+    volumes:
+      - ./ml-service/model:/app/model
+    networks:
+      - malaria-net
+
+networks:
+  malaria-net:
+    driver: bridge

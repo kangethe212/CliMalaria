@@ -1,0 +1,84 @@
+version: "3.1"
+
+stories:
+- story: greet and goodbye
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- story: ask about malaria symptoms
+  steps:
+  - intent: ask_malaria_symptoms
+  - action: utter_malaria_symptoms
+
+- story: ask about malaria prevention
+  steps:
+  - intent: ask_malaria_prevention
+  - action: utter_malaria_prevention
+
+- story: ask about malaria treatment
+  steps:
+  - intent: ask_malaria_treatment
+  - action: utter_malaria_treatment
+
+- story: ask about malaria risk
+  steps:
+  - intent: ask_malaria_risk
+  - action: utter_malaria_risk
+
+- story: greet and ask about symptoms
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_malaria_symptoms
+  - action: utter_malaria_symptoms
+
+- story: greet and ask about prevention
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_malaria_prevention
+  - action: utter_malaria_prevention
+
+- story: ask for county list
+  steps:
+  - intent: ask_county_list
+  - action: action_get_county_list
+
+- story: ask for county statistics
+  steps:
+  - intent: ask_county_stats
+  - action: action_get_county_stats
+
+- story: ask for prediction with county
+  steps:
+  - intent: predict_regional_cases
+  - action: action_predict_regional_cases
+
+- story: greet then ask for county list
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_county_list
+  - action: action_get_county_list
+
+- story: ask for county list then predict
+  steps:
+  - intent: ask_county_list
+  - action: action_get_county_list
+  - intent: predict_regional_cases
+  - action: action_predict_regional_cases
+
+- story: get stats then predict
+  steps:
+  - intent: ask_county_stats
+  - action: action_get_county_stats
+  - intent: predict_regional_cases
+  - action: action_predict_regional_cases

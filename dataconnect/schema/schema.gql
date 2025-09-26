@@ -1,0 +1,47 @@
+type County @table {
+  name: String!
+  countyCode: String!
+  region: String
+  populationEstimate: Int
+}
+
+type MalariaPrediction @table {
+  county: County!
+  predictionDate: Date!
+  predictedCases: Int!
+  predictionConfidence: Float!
+  modelVersionUsed: String
+}
+
+type HistoricalMalariaData @table {
+  county: County!
+  recordDate: Date!
+  actualCases: Int!
+  dataSource: String
+}
+
+type ClimateData @table {
+  county: County!
+  recordDate: Date!
+  temperature: Float!
+  humidity: Float!
+  rainfall: Float!
+  dataSource: String
+}
+
+type UserModel @table {
+  username: String!
+  email: String!
+  role: String!
+  organization: String
+  lastLogin: Timestamp
+}
+
+type Alert @table {
+  user: UserModel!
+  county: County!
+  alertDate: Timestamp!
+  message: String!
+  severity: String!
+  isRead: Boolean
+}

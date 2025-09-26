@@ -1,0 +1,151 @@
+version: "3.1"
+
+nlu:
+  - intent: regex_prediction_words
+    examples: |
+      - [Pp]redict|[Ff]orecast|[Pp]rojection|[Ff]uture|[Pp]rediction|[Ww]ill be|[Ww]ill have|[Ee]xpected|[Ee]stimate
+
+  - intent: greet
+    examples: |
+      - hey
+      - hello
+      - hi
+      - hello there
+      - good morning
+      - good evening
+      - hey there
+      - how are you
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - goodbye
+      - see you around
+      - see you later
+
+  - intent: affirm
+    examples: |
+      - yes
+      - y
+      - indeed
+      - of course
+      - that sounds good
+      - correct
+
+  - intent: deny
+    examples: |
+      - no
+      - n
+      - never
+      - I don't think so
+      - don't like that
+      - no way
+      - not really
+
+  - intent: ask_malaria_symptoms
+    examples: |
+      - What are the symptoms of malaria?
+      - How do I know if I have malaria?
+      - Tell me about malaria symptoms
+      - What signs should I look for?
+      - Symptoms of malaria
+      - How does malaria present?
+
+  - intent: ask_malaria_prevention
+    examples: |
+      - How can I prevent malaria?
+      - What precautions should I take against malaria?
+      - Tell me about malaria prevention
+      - How to avoid getting malaria?
+      - Malaria prevention methods
+      - Ways to protect from malaria
+
+  - intent: ask_malaria_treatment
+    examples: |
+      - How is malaria treated?
+      - What medicines are used for malaria?
+      - Tell me about malaria treatment
+      - How do doctors treat malaria?
+      - Malaria medication
+      - What's the cure for malaria?
+
+  - intent: ask_malaria_risk
+    examples: |
+      - Am I at risk for malaria?
+      - Who gets malaria the most?
+      - Malaria risk factors
+      - Is malaria common in my area?
+      - High risk groups for malaria
+      - Chances of getting malaria
+      - What puts someone at risk of malaria?
+      - How likely am I to get malaria?
+      - Why are some people more susceptible to malaria?
+      - What conditions increase malaria risk?
+      - Are tourists at risk for malaria?
+      - Does my medical condition increase my malaria risk?
+
+  - intent: bot_challenge
+    examples: |
+      - are you a bot?
+      - are you a human?
+      - am I talking to a bot?
+      - am I talking to a human?
+
+  - intent: ask_county_list
+    examples: |
+      - Which counties can you provide predictions for?
+      - What areas of Kenya do you have data for?
+      - Show me the list of counties
+      - What counties are covered?
+      - Which regions of Kenya can I get malaria data for?
+      - What counties do you track?
+      - Show me all the counties
+
+  - intent: ask_county_stats
+    examples: |
+      - Tell me about malaria in Kenyan counties
+      - What are the malaria statistics for Kenya?
+      - Which counties have the highest malaria rates?
+      - Tell me about malaria in [Kilifi](county)
+      - What's the malaria situation in [Nairobi](county)?
+      - How many malaria cases are in [Mombasa](county)?
+      - Malaria statistics for [Kwale](county)
+      - Tell me about [Lamu](county) county malaria numbers
+      - What are the malaria rates in [Taita Taveta](county)?
+
+  - intent: predict_regional_cases
+    examples: |
+      - Predict malaria cases for [Kilifi](county)
+      - How many malaria cases will [Mombasa](county) have next month?
+      - What will be the malaria situation in [Kwale](county) in the coming months?
+      - Forecast malaria for [Nairobi](county)
+      - Will malaria increase in [Lamu](county)?
+      - Predict malaria for [Taita Taveta](county) for the next [3](months) months
+      - Show me [Kilifi](county) malaria predictions for [6](months) months
+      - What are the malaria predictions for [Mombasa](county) for [4](months) months?
+      - Can you predict malaria cases in [Nairobi](county) for [2](months) months?
+      - How will malaria trend in [Kwale](county) over the next [3](months) months?
+      - Generate a malaria prediction for [Kilifi](county) County
+      - I need a forecast of malaria in [Nairobi](county) County
+      - What's the projected malaria situation for [Mombasa](county)?
+      - Can you tell me the future malaria numbers for [Kwale](county)?
+      - I want to see malaria projections for [Lamu](county) County
+      - Give me a [2](months) month prediction for malaria in [Taita Taveta](county)
+      - What will the malaria cases be in [Kilifi](county) in the coming [3](months) months?
+      - Show future malaria data for [Mombasa](county)
+      - Provide malaria forecasts for [Nairobi](county) County
+      - I'd like to see malaria predictions for [Kwale](county) for the next few months
+      - How many malaria cases should we expect in [Lamu](county) in the next [2](months) months?
+      - Can you predict the malaria trend in [Taita Taveta](county) County?
+      - What's the expected number of malaria cases in [Kilifi](county) in the next [three](months) months?
+      - How many cases are expected in [Nairobi](county) in the future?
+      - Estimate malaria cases for [Mombasa](county) over the next [six](months) months
+      - What will be the expected malaria situation in [Kwale](county)?
+      - Can you estimate the number of malaria cases for [Lamu](county) in [two](months) months?
+      - What's the projected number of cases for [Taita Taveta](county) County?
+      - Expected malaria numbers for [Kilifi](county) in the coming months
+      - What is the malaria forecast for [Nairobi](county)?
+      - Give me the expected case numbers for [Mombasa](county)
+      - How many malaria cases can [Kwale](county) expect next month?
+      - Tell me the expected malaria trend for [Lamu](county) County
+      - What are the estimated cases for [Taita Taveta](county)?

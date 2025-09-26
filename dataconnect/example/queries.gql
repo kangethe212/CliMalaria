@@ -1,0 +1,32 @@
+mutation CreateAlert @auth(level: USER) {
+  alert_insert(data: {
+    countyId_expr: "uuidV4()",
+    userId_expr: "auth.uid",
+    alertDate_expr: "request.time",
+    isRead: false,
+    message: "New alert!",
+    severity: "High"
+  })
+}
+
+query ListCounties @auth(level: PUBLIC) {
+  counties {
+    id
+    name
+    countyCode
+  }
+}
+
+query GetClimateDataForCounty($countyId: UUID!) @auth(level: PUBLIC) {
+  climateDatas(where: {countyId: {eq: $countyId}}) {
+    id
+    recordDate
+    temperature
+    rainfall
+    humidity
+  }
+}
+
+mutation UpdateUserRole($userId: UUID!, $role: String!) @auth(expr: "auth.token.admin == true") {
+  userModel_update(key: {id: $userId}, data: {role: $role})
+}

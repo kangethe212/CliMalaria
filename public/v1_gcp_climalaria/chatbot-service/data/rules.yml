@@ -1,0 +1,52 @@
+version: "3.1"
+
+rules:
+- rule: Always respond to greetings
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: Always say goodbye when user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Respond to bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- rule: Provide malaria info when asked about symptoms
+  steps:
+  - intent: ask_malaria_symptoms
+  - action: utter_malaria_symptoms
+
+- rule: Provide malaria info when asked about prevention
+  steps:
+  - intent: ask_malaria_prevention
+  - action: utter_malaria_prevention
+
+- rule: Provide malaria info when asked about treatment
+  steps:
+  - intent: ask_malaria_treatment
+  - action: utter_malaria_treatment
+
+- rule: Provide malaria info when asked about risk
+  steps:
+  - intent: ask_malaria_risk
+  - action: utter_malaria_risk
+
+- rule: Provide county list when asked
+  steps:
+  - intent: ask_county_list
+  - action: action_get_county_list
+
+- rule: Provide county statistics when asked
+  steps:
+  - intent: ask_county_stats
+  - action: action_get_county_stats
+
+- rule: Predict regional cases when asked
+  steps:
+  - intent: predict_regional_cases
+  - action: action_predict_regional_cases

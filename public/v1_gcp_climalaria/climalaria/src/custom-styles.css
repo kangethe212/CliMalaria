@@ -1,0 +1,208 @@
+/* Custom CSS for CliMalaria */
+
+/* Custom scrollbar classes */
+.scrollbar-light::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-light::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.scrollbar-light::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+.scrollbar-light::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom scrollbar - Dark theme */
+.scrollbar-dark::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-dark::-webkit-scrollbar-track {
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+.scrollbar-dark::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+.scrollbar-dark::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Custom scrollbar - Generic for both themes */
+.custom-scrollbar {
+  scrollbar-width: thin;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-blue-light {
+  background: linear-gradient(135deg, #0e1e8b 0%, #1e56fc 50%, #93c5fd 100%);
+}
+
+.bg-gradient-blue-dark {
+  background: linear-gradient(135deg, #0a1172 0%, #1330c6 50%, #4178f3 100%);
+}
+
+/* Text gradient animations */
+.text-gradient-to-r {
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Wave animation */
+.wave-animation {
+  animation: wave 10s ease-in-out infinite;
+}
+
+@keyframes wave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Floating card effect */
+.float-effect {
+  transition: transform 0.3s ease-in-out;
+}
+
+.float-effect:hover {
+  transform: translateY(-5px);
+}
+
+/* Pulse animation for loading effects */
+.pulse-animation {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* For message typing indicators */
+.typing-animation {
+  display: inline-flex;
+  align-items: center;
+}
+
+.typing-dot {
+  width: 6px;
+  height: 6px;
+  margin: 0 1px;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: typing 1.4s infinite both;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing {
+  0%, 60%, 100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Glass morphism effect for cards and modals */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.dark .glass-effect {
+  background: rgba(17, 24, 39, 0.75);
+  border: 1px solid rgba(55, 65, 81, 0.3);
+}
+
+/* Wave pattern background */
+.bg-wave-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%234178F3' fill-opacity='0.1' d='M0,160L48,165.3C96,171,192,181,288,181.3C384,181,480,171,576,149.3C672,128,768,96,864,112C960,128,1056,192,1152,213.3C1248,235,1344,213,1392,202.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: contain;
+}
+
+/* Shadows */
+.shadow-blue {
+  box-shadow: 0 4px 14px -2px rgba(65, 120, 243, 0.2);
+}
+
+.shadow-blue-lg {
+  box-shadow: 0 10px 25px -3px rgba(65, 120, 243, 0.3);
+}
+
+/* Button hover effects */
+.btn-hover-scale {
+  transition: transform 0.2s ease;
+}
+
+.btn-hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Card transitions */
+.card-transition {
+  transition: all 0.3s ease;
+}
+
+/* Message bubble styles */
+.message-bubble-user {
+  border-radius: 18px 18px 4px 18px;
+}
+
+.message-bubble-bot {
+  border-radius: 18px 18px 18px 4px;
+}
+
+/* Gradient text utility */
+.text-gradient-blue {
+  background: linear-gradient(to right, #1E56FC, #93C5FD);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .text-gradient-blue {
+  background: linear-gradient(to right, #4178F3, #93C5FD);
+}
