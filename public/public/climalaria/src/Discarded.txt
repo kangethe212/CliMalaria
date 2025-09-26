@@ -1,0 +1,20 @@
+  {/* <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                {[
+                  "What is the malaria prevalence in Kisumu county?",
+                  "Show me malaria trends in Kenya over the past 5 years",
+                  "What factors contribute to malaria spread in Kilifi?",
+                  "Predict malaria cases for Nairobi in the next month"
+                ].map((suggestion, index) => (
+                  <div 
+                    key={index}
+                    onClick={() => handleSendMessage(suggestion)}
+                    className={`p-4 rounded-lg border cursor-pointer transition-colors ${
+                      isDarkMode 
+                        ? "bg-gray-800 border-gray-700 hover:bg-gray-750 hover:border-blue-500" 
+                        : "bg-white border-gray-200 hover:bg-gray-50 hover:border-blue-400"
+                    } flex items-center`}
+                  >
+                    <p>{suggestion}</p>
+                  </div>
+                ))}
+              </div> */}
